@@ -8,6 +8,12 @@
 
 [独立 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
 
+## 更新与核对
+
+共享规则和 Claude 域名分别计划在北京时间每天 04:23 和 04:53 检查。校验通过且内容有变化时，才会产生新的[公开提交](https://github.com/kangweihao0321/proxy-rules/commits/main/)。设备按各自的刷新间隔下载，更新时间可能不同。
+
+设备应使用 `https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/` 下的固定地址。所有文件都可匿名下载，无需在设备里填写 GitHub 密钥。
+
 ## 来源与授权
 
 第三方规则按原许可保留。转换包括提取域名和进程条件、规范化网段及生成 sing-box JSON。SynlenceAI 过滤国内直连域名，使用 RIPE RIS 的 AS20473 网段。[快照记录](rules/third-party/snapshot.json) 包含上游摘要与规则数量。
