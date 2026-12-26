@@ -1,0 +1,4 @@
+# Claude 登录和网页验证。放在公共广告规则前，避免 a.hcaptcha.com 被拦截。
+# 其他网站使用相同验证主机时，家庭和外出版也走 Claude。公司版仍然直连。
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,challenges.cloudflare.com

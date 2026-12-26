@@ -1,0 +1,261 @@
+[
+  {
+    "id": "reject",
+    "stage": "ads",
+    "target": "REJECT",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/reject.txt"
+  },
+  {
+    "id": "BanAD",
+    "stage": "ads",
+    "target": "REJECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanAD.list"
+  },
+  {
+    "id": "BanProgramAD",
+    "stage": "ads",
+    "target": "REJECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanProgramAD.list"
+  },
+  {
+    "id": "Binance",
+    "stage": "services",
+    "target": "🇸🇬 新加坡",
+    "owner": "blackmatrix7",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Binance/Binance.list"
+  },
+  {
+    "id": "GoogleFCM",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/GoogleFCM.list"
+  },
+  {
+    "id": "GoogleCN",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/GoogleCN.list"
+  },
+  {
+    "id": "SteamCN",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/SteamCN.list"
+  },
+  {
+    "id": "telegramcidr",
+    "stage": "services",
+    "target": "消息与语音",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/telegramcidr.txt"
+  },
+  {
+    "id": "OpenAi",
+    "stage": "services",
+    "target": "海外 AI",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/OpenAi.list"
+  },
+  {
+    "id": "YouTube",
+    "stage": "services",
+    "target": "YouTube",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/YouTube.list"
+  },
+  {
+    "id": "Netflix",
+    "stage": "services",
+    "target": "流媒体",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Netflix.list"
+  },
+  {
+    "id": "Bahamut",
+    "stage": "services",
+    "target": "流媒体",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Bahamut.list"
+  },
+  {
+    "id": "BilibiliHMT",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/BilibiliHMT.list"
+  },
+  {
+    "id": "Bilibili",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Bilibili.list"
+  },
+  {
+    "id": "ChinaMedia",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaMedia.list"
+  },
+  {
+    "id": "ProxyMedia",
+    "stage": "services",
+    "target": "流媒体",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyMedia.list"
+  },
+  {
+    "id": "NetEaseMusic",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/NetEaseMusic.list"
+  },
+  {
+    "id": "OneDrive",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/OneDrive.list"
+  },
+  {
+    "id": "Microsoft",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Microsoft.list"
+  },
+  {
+    "id": "apple",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/apple.txt"
+  },
+  {
+    "id": "icloud",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/icloud.txt"
+  },
+  {
+    "id": "Download",
+    "stage": "services",
+    "target": "下载",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Download.list"
+  },
+  {
+    "id": "Epic",
+    "stage": "services",
+    "target": "网页",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Epic.list"
+  },
+  {
+    "id": "Origin",
+    "stage": "services",
+    "target": "网页",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Origin.list"
+  },
+  {
+    "id": "Sony",
+    "stage": "services",
+    "target": "网页",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Sony.list"
+  },
+  {
+    "id": "Steam",
+    "stage": "services",
+    "target": "网页",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Steam.list"
+  },
+  {
+    "id": "Nintendo",
+    "stage": "services",
+    "target": "网页",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Nintendo.list"
+  },
+  {
+    "id": "direct",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/direct.txt"
+  },
+  {
+    "id": "LocalAreaNetwork",
+    "stage": "local",
+    "target": "DIRECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/LocalAreaNetwork.list"
+  },
+  {
+    "id": "ChinaDomain",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaDomain.list"
+  },
+  {
+    "id": "ChinaCompanyIp",
+    "stage": "services",
+    "target": "🇨🇳 国内直连",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaCompanyIp.list"
+  },
+  {
+    "id": "cncidr",
+    "stage": "fallback",
+    "target": "🇨🇳 国内直连",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/cncidr.txt"
+  },
+  {
+    "id": "UnBan",
+    "stage": "services",
+    "target": "DIRECT",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/UnBan.list"
+  },
+  {
+    "id": "private",
+    "stage": "local",
+    "target": "DIRECT",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/private.txt"
+  },
+  {
+    "id": "ProxyGFWlist",
+    "stage": "services",
+    "target": "网页",
+    "owner": "ACL4SSR",
+    "url": "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyGFWlist.list"
+  },
+  {
+    "id": "proxy",
+    "stage": "services",
+    "target": "网页",
+    "owner": "Loyalsoldier",
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/proxy.txt"
+  },
+  {
+    "id": "SynlenceAI",
+    "stage": "ai",
+    "target": "海外 AI",
+    "owner": "SynlenceLab",
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AI/AI.list"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "smtp"
+      ],
+      "domain_keyword": [
+        "aria2"
+      ],
+      "domain_regex": [
+        "(^|\\.)assets[0-9]+\\.xboxlive\\.(com|cn)$"
+      ]
+    },
+    {
+      "process_name": [
+        "aria2c.exe",
+        "fdm.exe",
+        "Folx.exe",
+        "NetTransport.exe",
+        "Thunder.exe",
+        "Transmission.exe",
+        "uTorrent.exe",
+        "WebTorrent.exe",
+        "WebTorrent Helper.exe",
+        "qbittorrent.exe",
+        "DownloadService.exe",
+        "Weiyun.exe",
+        "baidunetdisk.exe"
+      ]
+    }
+  ]
+}

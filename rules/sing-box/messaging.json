@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "telegram.org",
+        "telegram.me",
+        "telegram.dog",
+        "t.me",
+        "telegra.ph",
+        "discord.com",
+        "discord.gg",
+        "discordapp.net",
+        "discordapp.com",
+        "discord.media",
+        "discordcdn.com",
+        "whatsapp.com",
+        "whatsapp.net",
+        "signal.org"
+      ]
+    }
+  ]
+}

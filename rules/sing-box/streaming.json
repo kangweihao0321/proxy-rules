@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "netflix.com",
+        "netflix.net",
+        "nflxvideo.net",
+        "nflximg.net",
+        "nflxext.com",
+        "nflxso.net",
+        "nflximg.com",
+        "disneyplus.com",
+        "dssott.com",
+        "bamgrid.com",
+        "hulu.com",
+        "max.com",
+        "hbomax.com",
+        "primevideo.com",
+        "twitch.tv",
+        "ttvnw.net",
+        "spotify.com",
+        "scdn.co"
+      ]
+    }
+  ]
+}

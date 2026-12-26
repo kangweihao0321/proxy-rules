@@ -1,0 +1,191 @@
+{
+  "reject": {
+    "sha256": "e12adf1e7023ef237c8ca87a97c97bacab2a3e94689ff99d8381f5d1b717a1f4",
+    "converted": 217884,
+    "client_only": {}
+  },
+  "BanAD": {
+    "sha256": "8e9ac673d8f8d51a52595127f7c80ef65c288c372b0df363f0b62812990ab979",
+    "converted": 589,
+    "client_only": {}
+  },
+  "BanProgramAD": {
+    "sha256": "35cefd7a4c01d2efa9b4c7928e21caa348f78a3f60b46d7d850f1e3334a5a766",
+    "converted": 1016,
+    "client_only": {}
+  },
+  "Binance": {
+    "sha256": "034b1730ac0adb39a8a88685d6f6864a7070a14d722acbf8f3859806b28b92a4",
+    "converted": 12,
+    "client_only": {}
+  },
+  "GoogleFCM": {
+    "sha256": "f8dfe46062778746deba764cff47661a98ece8176a58d3e4898bdfdf87c529d9",
+    "converted": 44,
+    "client_only": {}
+  },
+  "GoogleCN": {
+    "sha256": "00ffcc16d0eb1898cba4f9c2cc2ce76a8f70bef7a03aea436dad79982b77c8ca",
+    "converted": 29,
+    "client_only": {}
+  },
+  "SteamCN": {
+    "sha256": "2581f7b3dfeb9af09ecc42b86755771a986a48f1a56b193c7839509428d03165",
+    "converted": 17,
+    "client_only": {}
+  },
+  "telegramcidr": {
+    "sha256": "0d7d5252552d4dfd75c5b76bab4bfdb3313c1946611e22039d06008c7ef3c678",
+    "converted": 12,
+    "client_only": {}
+  },
+  "OpenAi": {
+    "sha256": "3fde01190c82d9911cb247d99e941cb3b8e53c410e574240bc7d2a9227b153ab",
+    "converted": 17,
+    "client_only": {}
+  },
+  "YouTube": {
+    "sha256": "698d3112095ac6301b1f8c531da539498a2466d0f5d53f7ab8ded55ef14295bf",
+    "converted": 14,
+    "client_only": {}
+  },
+  "Netflix": {
+    "sha256": "f1395e46cefae2e4a57ea7ca2dd442dc98bc9204886310e401215dc70bea387c",
+    "converted": 40,
+    "client_only": {}
+  },
+  "Bahamut": {
+    "sha256": "b308f53b6ccdb5a1dd092fe08c7f6e1197c7168b2d1e20f1f73d5a7499540a2f",
+    "converted": 5,
+    "client_only": {}
+  },
+  "BilibiliHMT": {
+    "sha256": "074d94bc66219f7a229a0ddc7150e3befb088b4fbbe3312dc3f95456b2fef96c",
+    "converted": 21,
+    "client_only": {}
+  },
+  "Bilibili": {
+    "sha256": "9986f6a9365805d18d28d447d79ca2abddfb77ee5177490af979ed4bf7ce26a2",
+    "converted": 21,
+    "client_only": {}
+  },
+  "ChinaMedia": {
+    "sha256": "a18ec9b9755fecb29ad2cb3ba73ad87b3d5db855d3947ef3811fd490f0904b0a",
+    "converted": 39,
+    "client_only": {}
+  },
+  "ProxyMedia": {
+    "sha256": "9e09ef9064889a50894cbcef6a5adcc105dbec99b784b13e2f7501e6c0e18ec2",
+    "converted": 309,
+    "client_only": {
+      "URL-REGEX": 1
+    }
+  },
+  "NetEaseMusic": {
+    "sha256": "8254e2518082103b7b3f88063562cefc3e04350b74aa411aad0ee4a66e8a9338",
+    "converted": 37,
+    "client_only": {}
+  },
+  "OneDrive": {
+    "sha256": "798fe9b6ed2920a7caa5b75eb44a2e41e464878ff87b38ec962cc2ec13d8be3c",
+    "converted": 17,
+    "client_only": {}
+  },
+  "Microsoft": {
+    "sha256": "b502566c1b86d5512111bd4a2bb5d808eda4e36aad3009a3ca05da354c09449e",
+    "converted": 79,
+    "client_only": {}
+  },
+  "apple": {
+    "sha256": "0ae52311f528d0a188439ffd6989328a952a0a0e560f701f0b151505a2457873",
+    "converted": 165,
+    "client_only": {}
+  },
+  "icloud": {
+    "sha256": "a249f9712c5f9de1d05fdf99d8d5111e09758bb54055aed870b69c50aa5143c3",
+    "converted": 53,
+    "client_only": {}
+  },
+  "Download": {
+    "sha256": "62b72d16b8f2bcbc80eb2c7af35dc03b31c4d82e732af6d227c2a311f04bdadc",
+    "converted": 16,
+    "client_only": {
+      "URL-REGEX": 6
+    }
+  },
+  "Epic": {
+    "sha256": "b0118e7d13c1e4327b8208c1c932254bce9b3781079f555a65f116d6d5d9beea",
+    "converted": 6,
+    "client_only": {}
+  },
+  "Origin": {
+    "sha256": "f8629e362757a0437696b8df896f4fee0d24c8bca166a076a2b8fa9c179542ff",
+    "converted": 7,
+    "client_only": {}
+  },
+  "Sony": {
+    "sha256": "26cf715208bc562ba8d8e8d55c880336b5d6662b44b71418978e159148c776cb",
+    "converted": 5,
+    "client_only": {}
+  },
+  "Steam": {
+    "sha256": "da20bcf2b9b83a3595b8b1bf8312923dd6163dcabdf5dabfde758a26b27bf3c0",
+    "converted": 17,
+    "client_only": {}
+  },
+  "Nintendo": {
+    "sha256": "9c87d2656c1b1e74494f3f9acc72a0fbb4170d3915f533f78775bd2a20b7e7d4",
+    "converted": 15,
+    "client_only": {}
+  },
+  "direct": {
+    "sha256": "90f759d91067af36bcde628b493771a7434d1a498a35910a77fcf46444fe9bfe",
+    "converted": 108094,
+    "client_only": {}
+  },
+  "LocalAreaNetwork": {
+    "sha256": "0789504d97d8f5b14513c529c61c06f4f862c5cfd20f7cb30bbcd38357e54468",
+    "converted": 37,
+    "client_only": {}
+  },
+  "ChinaDomain": {
+    "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
+    "converted": 643,
+    "client_only": {}
+  },
+  "ChinaCompanyIp": {
+    "sha256": "cbc63e3daee0c0467558394ce0cfdd342f28e6c0f903bc4b35b6a5f06279d160",
+    "converted": 208,
+    "client_only": {}
+  },
+  "cncidr": {
+    "sha256": "8c272e3b98f142ef246d854aa08a2e8746ababb08b291cce5cee601ba0335511",
+    "converted": 5404,
+    "client_only": {}
+  },
+  "UnBan": {
+    "sha256": "016837560f1f0eeb576f81600c95b547bd82e27ba27a175a3b5010de9bd18ffa",
+    "converted": 31,
+    "client_only": {}
+  },
+  "private": {
+    "sha256": "0a12195dca956080fae8d577186a5760887fda60fdc3f6a08238cd68a32c8045",
+    "converted": 132,
+    "client_only": {}
+  },
+  "ProxyGFWlist": {
+    "sha256": "c54881610a8c4c6d83289688514de097726ed1239afd652ff813bb85efa65560",
+    "converted": 7381,
+    "client_only": {}
+  },
+  "proxy": {
+    "sha256": "f5195d81a60f3774d5f6c0fe8406de37a8f014d087211881508cc0958862ebed",
+    "converted": 26908,
+    "client_only": {}
+  },
+  "SynlenceAI": {
+    "sha256": "dc9928749cd728457bad8f84bdd2edaad64b5ee90a3d23ae27e14a75e4d78995",
+    "converted": 1270,
+    "client_only": {}
+  }
+}

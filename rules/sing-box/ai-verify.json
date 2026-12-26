@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hcaptcha.com"
+      ],
+      "domain": [
+        "challenges.cloudflare.com"
+      ]
+    }
+  ]
+}

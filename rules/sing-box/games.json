@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "riotgames.com",
+        "leagueoflegends.com",
+        "valorant.com",
+        "battle.net",
+        "blizzard.com",
+        "epicgames.dev"
+      ]
+    }
+  ]
+}

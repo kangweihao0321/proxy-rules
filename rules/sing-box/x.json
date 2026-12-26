@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "x.com",
+        "twitter.com",
+        "twitter.net",
+        "twimg.com",
+        "t.co",
+        "tweetdeck.com",
+        "twitterinc.com"
+      ]
+    }
+  ]
+}

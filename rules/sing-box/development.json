@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "github.com",
+        "github.io",
+        "githubassets.com",
+        "githubusercontent.com",
+        "gitlab.com",
+        "bitbucket.org",
+        "stackoverflow.com",
+        "npmjs.com",
+        "pypi.org",
+        "docker.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# 分流规则与通用配置
+
+这里提供可直接下载的规则和无节点模板。规则每天检查更新，已导入的配置按 24 小时的间隔刷新规则集。分组、检测网址或 DNS 有变化时，需要重新导入配置。
+
+- Shadowrocket [外出模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/away.conf) 将 Gemini、Claude 和其他海外 AI 分开。请先添加自己的节点。
+- Shadowrocket [公司模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/company.conf) 只代理 [Gemini 专用域名](rules/gemini.list)，其余直连。
+- [ShellCrash 模板](configs/shellcrash.json) 供 sing-box 合并共享规则。没有节点、订阅或管理接口，请勿直接覆盖路由器配置。
+
+[独立 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
+
+## 来源与授权
+
+第三方规则按原许可保留。转换包括提取域名和进程条件、规范化网段及生成 sing-box JSON。SynlenceAI 过滤国内直连域名，使用 RIPE RIS 的 AS20473 网段。[快照记录](rules/third-party/snapshot.json) 包含上游摘要与规则数量。
+
+| 来源 | 许可 |
+| --- | --- |
+| [ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | [CC BY-SA 4.0](rules/third-party/ACL4SSR.LICENSE) |
+| [Loyalsoldier](https://github.com/Loyalsoldier/surge-rules) | [GPL v3](rules/third-party/Loyalsoldier.LICENSE) |
+| [blackmatrix7](https://github.com/blackmatrix7/ios_rule_script) | [GPL v2](rules/third-party/blackmatrix7.LICENSE) |
+| [SynlenceLab](https://github.com/SynlenceLab/SynlenceRule) | [GPL v3](rules/third-party/SynlenceLab.LICENSE) |
+| [V2Fly](https://github.com/v2fly/domain-list-community) | [许可文件](rules/third-party/V2Fly.LICENSE) |
+| [DustinWin](https://github.com/DustinWin/ruleset_geodata/tree/sing-box-ruleset) | [GPL v3](rules/gateway/LICENSE) · [原始 SRS 和可编辑 JSON](rules/gateway/) |

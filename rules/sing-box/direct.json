@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cn",
+        "localhost",
+        "local",
+        "deepseek.com",
+        "doubao.com",
+        "cici.com",
+        "ciciai.com",
+        "ciciaicdn.com",
+        "dola.com",
+        "coze.com",
+        "qwen.ai",
+        "qwen.com",
+        "qwenlm.ai",
+        "tongyi.aliyun.com",
+        "kimi.com",
+        "kimi.ai",
+        "moonshot.cn",
+        "moonshot.ai",
+        "yuanbao.tencent.com",
+        "zhipuai.cn",
+        "bigmodel.cn",
+        "chatglm.cn",
+        "yiyan.baidu.com",
+        "minimax.io",
+        "hunyuan.tencent.com",
+        "kling.ai",
+        "tabbit.ai",
+        "marscode.com",
+        "qoder.com",
+        "trae.ai",
+        "mirrors.aliyun.com",
+        "mirrors.cloud.tencent.com",
+        "npmmirror.com",
+        "steamchina.com",
+        "steamcontent.com.cn",
+        "qq.com",
+        "163.com",
+        "wegame.com"
+      ]
+    }
+  ]
+}

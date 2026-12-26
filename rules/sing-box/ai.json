@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "accounts.google.com"
+      ],
+      "domain_suffix": [
+        "ai.google.dev",
+        "chatgpt.com",
+        "openai.com",
+        "oaistatic.com",
+        "oaiusercontent.com",
+        "chat.com",
+        "cursor.com",
+        "cursor.sh",
+        "cursorapi.com",
+        "githubcopilot.com",
+        "copilot.github.com",
+        "copilot-proxy.githubusercontent.com",
+        "copilot.microsoft.com",
+        "copilot.cloud.microsoft",
+        "grok.x.com",
+        "grok.com",
+        "x.ai",
+        "perplexity.ai",
+        "mistral.ai",
+        "openrouter.ai"
+      ]
+    }
+  ]
+}

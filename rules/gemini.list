@@ -1,0 +1,10 @@
+# 三种环境共用。公司版用这些精确主机生成 DNS 映射，通用登录见 ai.list。
+
+# Gemini 网页、会话接口与静态资源
+DOMAIN,gemini.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,gemini.gstatic.com
+
+# Google AI Studio 与 Gemini API
+DOMAIN,aistudio.google.com
+DOMAIN,generativelanguage.googleapis.com

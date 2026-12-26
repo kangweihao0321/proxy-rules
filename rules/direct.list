@@ -1,0 +1,44 @@
+DOMAIN-SUFFIX,cn
+DOMAIN-SUFFIX,localhost
+DOMAIN-SUFFIX,local
+
+# 国内 AI 服务，跟随「国内直连」组
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,ciciaicdn.com
+DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,tongyi.aliyun.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,yuanbao.tencent.com
+DOMAIN-SUFFIX,zhipuai.cn
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,yiyan.baidu.com
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,tabbit.ai
+
+# 国内 AI 编程工具
+DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,trae.ai
+
+# 软件镜像、游戏和常用国内站点
+DOMAIN-SUFFIX,mirrors.aliyun.com
+DOMAIN-SUFFIX,mirrors.cloud.tencent.com
+DOMAIN-SUFFIX,npmmirror.com
+DOMAIN-SUFFIX,steamchina.com
+DOMAIN-SUFFIX,steamcontent.com.cn
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,wegame.com

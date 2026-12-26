@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "anthropic.com",
+        "claude.ai",
+        "claude.com",
+        "claude.app",
+        "clau.de",
+        "claudeusercontent.com",
+        "claudemcpclient.com",
+        "claudemcpcontent.com",
+        "claude.site",
+        "claudepages.dev",
+        "ant.dev",
+        "anthropic.team",
+        "antspace.dev",
+        "chatbotclaude.com",
+        "claude.dev",
+        "claude.new",
+        "claudeacademy.com",
+        "claudestudio.com"
+      ],
+      "domain": [
+        "anthropic.auth0.com",
+        "anthropic.com.cdn.cloudflare.net",
+        "anthropic-com.ghost.io",
+        "servd-anthropic-website.b-cdn.net"
+      ]
+    }
+  ]
+}
