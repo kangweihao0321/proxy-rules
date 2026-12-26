@@ -12,6 +12,8 @@
 
 共享规则和 Claude 域名分别计划在北京时间每天 04:23 和 04:53 检查。校验通过且内容有变化时，才会产生新的[公开提交](https://github.com/kangweihao0321/proxy-rules/commits/main/)。设备按各自的刷新间隔下载，更新时间可能不同。
 
+在 Shadowrocket 的「配置」中点开文件右侧的详情，查看「规则集 URL」的下载进度。外出模板应为 50/50，公司模板应为 1/1。若下载失败，先核对当前配置里的规则地址。
+
 设备应使用 `https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/` 下的固定地址。所有文件都可匿名下载，无需在设备里填写 GitHub 密钥。
 
 ## 来源与授权
