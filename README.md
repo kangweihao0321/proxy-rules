@@ -6,7 +6,7 @@
 - Shadowrocket [公司模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/company.conf) 只代理 [Gemini 清单](rules/gemini.list) 中的七个精确域名。Google 登录、其他公共接口和公司内网保持直连。
 - [ShellCrash 模板](configs/shellcrash.json) 供 sing-box 合并共享规则。没有节点、订阅或管理接口，请勿直接覆盖路由器配置。
 
-[独立 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
+外出版直接引用[外出 Gemini 清单](rules/away/gemini.list)，包含共享域名、Google 登录和 Gemini 子域名。旧版需重新导入一次 `away.conf`，此后清单每天刷新。[其他 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
 
 ## 更新与核对
 
