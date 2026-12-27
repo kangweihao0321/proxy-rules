@@ -3,12 +3,16 @@
 这里提供可直接下载的规则和无节点模板。规则每天检查更新，已导入的配置按 24 小时的间隔刷新规则集。分组、检测网址或 DNS 有变化时，需要重新导入配置。
 
 - Shadowrocket [外出模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/away.conf) 将 Gemini、Claude 和其他海外 AI 分开。请先添加自己的节点。
-- Shadowrocket [公司模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/company.conf) 只代理 [Gemini 专用域名](rules/gemini.list)，其余直连。
+- Shadowrocket [公司模板 v6](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/company.conf) 将 [Gemini 清单](rules/gemini.list) 的五个域名和 Antigravity CLI 的两个接口交给「✨ Gemini」。Google 登录、其他公共接口和公司内网保持直连。
 - [ShellCrash 模板](configs/shellcrash.json) 供 sing-box 合并共享规则。没有节点、订阅或管理接口，请勿直接覆盖路由器配置。
 
 [独立 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
 
 ## 更新与核对
+
+从公司版 v5 升级时，请重新导入完整的 `company.conf` 并选用它。新版在配置中精确匹配 `daily-cloudcode-pa.googleapis.com` 和 `aicode.googleapis.com`，同时为它们指定代理 DNS。仅刷新规则集不会更新这两条规则。
+
+在「代理分组 → ✨ Gemini」选择「🔄 Gemini 自动切换」。公开模板按订阅名称筛选，优先美国，备用新加坡。两地均不可用时停止出站。自动检测只检查 Gemini 网页连通性。若 CLI 仍提示地区受限，在「👆 Gemini 手选节点」选好线路，再将「✨ Gemini」切到手选组，重新发起对话验证。
 
 共享规则和 Claude 域名分别计划在北京时间每天 04:23 和 04:53 检查。校验通过且内容有变化时，才会产生新的[公开提交](https://github.com/kangweihao0321/proxy-rules/commits/main/)。设备按各自的刷新间隔下载，更新时间可能不同。
 
