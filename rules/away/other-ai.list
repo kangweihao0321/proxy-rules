@@ -32,7 +32,6 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
-DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients.google.com
@@ -54,7 +53,6 @@ DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
-DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,geller-pa.googleapis.com
 DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN,hatch.ecto1.ai

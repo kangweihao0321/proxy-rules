@@ -1,5 +1,7 @@
 # ✨ Gemini · 由 scripts/build.py 生成
 DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
 DOMAIN,accounts.google.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,gemini.google

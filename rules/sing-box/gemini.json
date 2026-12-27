@@ -7,7 +7,9 @@
         "geminiweb-pa.clients6.google.com",
         "gemini.gstatic.com",
         "aistudio.google.com",
-        "generativelanguage.googleapis.com"
+        "generativelanguage.googleapis.com",
+        "daily-cloudcode-pa.googleapis.com",
+        "aicode.googleapis.com"
       ]
     }
   ]

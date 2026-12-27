@@ -8,3 +8,7 @@ DOMAIN,gemini.gstatic.com
 # Google AI Studio 与 Gemini API
 DOMAIN,aistudio.google.com
 DOMAIN,generativelanguage.googleapis.com
+
+# Antigravity CLI
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
