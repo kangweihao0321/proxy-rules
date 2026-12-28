@@ -8,6 +8,14 @@
 
 外出版直接引用[外出 Gemini 清单](rules/away/gemini.list)，包含共享域名、Google 登录和 Gemini 子域名。旧版需重新导入一次 `away.conf`，此后清单每天刷新。[其他 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
 
+## 规则维护
+
+本仓库保存规则源文件和生成结果。现有设备继续使用原来的 `main/configs/` 和 `main/rules/` 地址，无需重新导入。
+
+- 自定义域名维护在 `rules/` 顶层的 `.list` 文件。对应的 `rules/sing-box/` 和 `rules/away/` 文件由生成器更新。
+- 第三方规则的来源和分流目标见 [sources.json](rules/third-party/sources.json)。自动任务检查上游、更新快照并测试两种格式。
+- 三份 `configs/` 模板使用空节点生成。手动维护时，请先完成生成和测试，再将源文件和对应产物一起提交。请勿上传个人订阅、节点或设备配置。
+
 ## 更新与核对
 
 Antigravity CLI 使用的 `daily-cloudcode-pa.googleapis.com` 和 `aicode.googleapis.com` 已加入共享的 [Gemini 清单](rules/gemini.list)。家庭版和外出版刷新规则集后，这两个域名也会走「✨ Gemini」。公司版重新导入完整的 `company.conf` 可移除旧的重复规则，并保留七个域名的代理 DNS 设置。
