@@ -364,6 +364,10 @@
         "outbound": "🟠 Claude"
       },
       {
+        "rule_set": "proxy-config-web-allow",
+        "outbound": "网页"
+      },
+      {
         "rule_set": "third-reject",
         "outbound": "REJECT"
       },
@@ -607,6 +611,14 @@
         "format": "source",
         "download_detour": "DIRECT",
         "url": "https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/rules/sing-box/ai-verify.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "proxy-config-web-allow",
+        "format": "source",
+        "download_detour": "DIRECT",
+        "url": "https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/rules/sing-box/web-allow.json",
         "update_interval": "1d"
       },
       {
