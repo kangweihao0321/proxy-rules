@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain": [
-        "hq1.appsflyer.com"
+        "hq1.appsflyer.com",
+        "cdn.appsflyer.com"
       ]
     }
   ]
