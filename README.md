@@ -10,7 +10,7 @@
 
 ## 规则维护
 
-配置按客户端分为 [Shadowrocket](configs/shadowrocket/)、[sing-box](configs/sing-box/) 和 [Surge](configs/surge/)。Surge 暂无模板。新增订阅请使用对应子目录里的文件。`configs/` 根目录保留三份同步更新的兼容副本，现有设备无需修改地址。规则地址保持不变。
+配置按客户端分为 [Shadowrocket](configs/shadowrocket/)、[sing-box](configs/sing-box/) 和 [Surge](configs/surge/)。Surge 提供可选的 Tailscale 家庭子网路由片段。新增订阅请使用对应子目录里的文件。`configs/` 根目录保留三份同步更新的兼容副本，现有设备无需修改地址。规则地址保持不变。
 
 - 自定义域名维护在 `rules/` 顶层的 `.list` 文件。对应的 `rules/sing-box/` 和 `rules/away/` 文件由生成器更新。
 - 第三方规则的来源和分流目标见 [sources.json](rules/third-party/sources.json)。自动任务检查上游、更新快照并测试两种格式。

@@ -1,0 +1,2 @@
+[Rule]
+IP-CIDR,172.16.50.0/24,TAILSCALE,no-resolve
