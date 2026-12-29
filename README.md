@@ -2,15 +2,15 @@
 
 这里提供可直接下载的规则和无节点模板。规则每天检查更新，已导入的配置按 24 小时的间隔刷新规则集。分组、检测网址或 DNS 有变化时，需要重新导入配置。
 
-- Shadowrocket [外出模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/away.conf) 将 Gemini、Claude 和其他海外 AI 分开。请先添加自己的节点。
-- Shadowrocket [公司模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/company.conf) 只代理 [Gemini 清单](rules/gemini.list) 中的七个精确域名。Google 登录、其他公共接口和公司内网保持直连。
-- [ShellCrash 模板](configs/shellcrash.json) 供 sing-box 合并共享规则。没有节点、订阅或管理接口，请勿直接覆盖路由器配置。
+- Shadowrocket [外出模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/shadowrocket/away.conf) 将 Gemini、Claude 和其他海外 AI 分开。请先添加自己的节点。
+- Shadowrocket [公司模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/shadowrocket/company.conf) 只代理 [Gemini 清单](rules/gemini.list) 中的七个精确域名。Google 登录、其他公共接口和公司内网保持直连。
+- [ShellCrash 模板](configs/sing-box/shellcrash.json) 供 sing-box 合并共享规则。没有节点、订阅或管理接口，请勿直接覆盖路由器配置。
 
 外出版直接引用[外出 Gemini 清单](rules/away/gemini.list)，包含共享域名、Google 登录和 Gemini 子域名。旧版需重新导入一次 `away.conf`，此后清单每天刷新。[其他 AI 清单](rules/away/) 可单独使用。其他规则见 [Shadowrocket 清单](rules/)、[sing-box 规则](rules/sing-box/) 和 [第三方来源](rules/third-party/sources.json)。
 
 ## 规则维护
 
-本仓库保存规则源文件和生成结果。现有设备继续使用原来的 `main/configs/` 和 `main/rules/` 地址，无需重新导入。
+配置按客户端分为 [Shadowrocket](configs/shadowrocket/)、[sing-box](configs/sing-box/) 和 [Surge](configs/surge/)。Surge 暂无模板。新增订阅请使用对应子目录里的文件。`configs/` 根目录保留三份同步更新的兼容副本，现有设备无需修改地址。规则地址保持不变。
 
 - 自定义域名维护在 `rules/` 顶层的 `.list` 文件。对应的 `rules/sing-box/` 和 `rules/away/` 文件由生成器更新。
 - 第三方规则的来源和分流目标见 [sources.json](rules/third-party/sources.json)。自动任务检查上游、更新快照并测试两种格式。
