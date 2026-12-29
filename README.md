@@ -11,7 +11,9 @@
 
 ## 规则维护
 
-配置按客户端分为 [Shadowrocket](configs/shadowrocket/)、[sing-box](configs/sing-box/) 和 [Surge](configs/surge/)。Surge 提供可选的 Tailscale 家庭子网路由片段。新增订阅请使用对应子目录里的文件。`configs/` 根目录保留三份同步更新的兼容副本，现有设备无需修改地址。规则地址保持不变。
+配置只放在 [Shadowrocket](configs/shadowrocket/)、[sing-box](configs/sing-box/) 和 [Surge](configs/surge/) 子目录中。Surge 另提供可选的 Tailscale 家庭子网路由片段。
+
+仍从 `configs/` 顶层下载模板的设备需要更新地址。Shadowrocket 请改用上方的外出或公司模板，ShellCrash 的同步脚本请改用 [sing-box 模板](https://raw.githubusercontent.com/kangweihao0321/proxy-rules/main/configs/sing-box/shellcrash.json)。已导入的本地配置可以继续使用，`rules/` 下的规则集地址不变。
 
 - 自定义域名维护在 `rules/` 顶层的 `.list` 文件。对应的 `rules/sing-box/` 和 `rules/away/` 文件由生成器更新。
 - 第三方规则的来源和分流目标见 [sources.json](rules/third-party/sources.json)。自动任务检查上游、更新快照并测试两种格式。
