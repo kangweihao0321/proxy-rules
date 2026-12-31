@@ -1,7 +1,7 @@
 {
   "reject": {
-    "sha256": "c861d27452baa177cb219f7073ca0af8a703868f6a97ab36de27c54ece94cb61",
-    "converted": 222085,
+    "sha256": "f12ad7ab515bc4d3c85d9fccb3b4333101d1a2cfd7015c4afa1c32639c24d010",
+    "converted": 222487,
     "client_only": {}
   },
   "BanAD": {
@@ -179,13 +179,13 @@
     "client_only": {}
   },
   "proxy": {
-    "sha256": "06ae2978a66c0f9c1f61fce03cb647cb41009b6dfac555162f67e369644556ce",
-    "converted": 27099,
+    "sha256": "fb338e4d0f0c10eb4f3e3c16d242cca20eeba237ea5bdc37294f18cc4963d2c1",
+    "converted": 27106,
     "client_only": {}
   },
   "SynlenceAI": {
-    "sha256": "36bff412996ccc352aeae706692835357204ed38fa64e77acc4265e303c38d72",
-    "converted": 1269,
+    "sha256": "533525dfab99422e8866e31eca53311a0d4ad2f6c2e0be2e2b23d29eb5b89fcd",
+    "converted": 1280,
     "client_only": {}
   }
 }
