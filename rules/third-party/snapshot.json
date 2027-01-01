@@ -1,7 +1,7 @@
 {
   "reject": {
-    "sha256": "f12ad7ab515bc4d3c85d9fccb3b4333101d1a2cfd7015c4afa1c32639c24d010",
-    "converted": 222487,
+    "sha256": "72f2aa2c2e09dfc78d560a7d8b55c2d36e6a655e45ef67827a72f796fc05e760",
+    "converted": 222902,
     "client_only": {}
   },
   "BanAD": {
@@ -139,8 +139,8 @@
     "client_only": {}
   },
   "direct": {
-    "sha256": "61261255fcdc0a74dea4817832fe2ccf97ca382fafd1557a968c0c301521a06d",
-    "converted": 108606,
+    "sha256": "c8bc6760c2ff4a612f0aa168922b0820dce171d7c183510fc83babfa05bf10fa",
+    "converted": 108653,
     "client_only": {}
   },
   "LocalAreaNetwork": {
@@ -159,8 +159,8 @@
     "client_only": {}
   },
   "cncidr": {
-    "sha256": "8c272e3b98f142ef246d854aa08a2e8746ababb08b291cce5cee601ba0335511",
-    "converted": 5404,
+    "sha256": "dae99893d02347e0467b26ef8a332efc6897728c50b0733bbdaadfa5e0a1fa07",
+    "converted": 5407,
     "client_only": {}
   },
   "UnBan": {
@@ -179,13 +179,13 @@
     "client_only": {}
   },
   "proxy": {
-    "sha256": "fb338e4d0f0c10eb4f3e3c16d242cca20eeba237ea5bdc37294f18cc4963d2c1",
-    "converted": 27106,
+    "sha256": "4ce139fa587b2fa7083f85a92477c457ba8023ce5708a922eb34e09074d72872",
+    "converted": 27107,
     "client_only": {}
   },
   "SynlenceAI": {
-    "sha256": "533525dfab99422e8866e31eca53311a0d4ad2f6c2e0be2e2b23d29eb5b89fcd",
-    "converted": 1280,
+    "sha256": "89bc3d10860221e80a2ca60cf377e1b210b1ded6538ab59729245066af568b6c",
+    "converted": 1283,
     "client_only": {}
   }
 }
